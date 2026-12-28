@@ -1,9 +1,9 @@
 # Hi, I'm Anne Floor 👋
 
 <p>
-  <a href="https://www.linkedin.com/in/afholtrop/"><img src="tickets/linkedin.svg" alt="Connect on LinkedIn" height="38"></a>
-  <a href="https://scholar.google.com/citations?user=GmIyf_wAAAAJ"><img src="tickets/papers.svg" alt="Read my papers" height="38"></a>
-  <a href="https://github.com/HoltropAF/Decoding_AI_course"><img src="tickets/ai-course.svg" alt="Take the AI course" height="38"></a>
+  <a href="https://www.linkedin.com/in/afholtrop/"><img src="tickets/linkedin.svg" alt="Connect on LinkedIn" height="22"></a>
+  <a href="https://scholar.google.com/citations?user=GmIyf_wAAAAJ"><img src="tickets/papers.svg" alt="Read my papers" height="22"></a>
+  <a href="https://github.com/HoltropAF/Decoding_AI_course"><img src="tickets/ai-course.svg" alt="Take the AI course" height="22"></a>
 </p>
 
 I'm a bioinformatician at Amsterdam UMC, working where [Epidemiology & Data Science](https://www.vumc.nl/research/overzicht/epidemiologie-en-data-science-eds.htm) meets the [Core Facility Metabolomics](https://www.amc.nl/web/core-facility-metabolomics.htm). Every sample holds thousands of signals, and I love finding the story they tell: from raw mass spectrometry data, mainly LC-MS, to results people can build on. My work brings together three worlds:
