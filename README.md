@@ -20,7 +20,7 @@ My daily languages are R and Python, with a touch of SQL and Bash. Generative AI
 
 Outside work, I follow my curiosity to concert halls, into the kitchen and deep under the surface of the ocean (PADI Open Water 🤿). There is always another show to look forward to, another recipe to try and another place to discover.
 
-My love of organising comes along wherever I go. When no app remembered my concerts the way I wanted, I built one myself. An experiment to gather all my recipes grew into a complete cookbook, and an old Notion template found a second life as a map full of side quests. Add the AI course, and together they form a little street of their own.
+My love of organising comes along wherever I go. When no app remembered my concerts the way I wanted, I built one myself. An experiment to gather all my recipes grew into a complete cookbook, and an old Notion template found a second life as a map full of side quests. The newest one, [deepdive](https://deepdive-olive.vercel.app), remembers my dives and every animal I met on them. Add the AI course, and together they form a little street of their own.
 
 Pick a door and step inside:
 
